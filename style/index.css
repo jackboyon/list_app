@@ -1,0 +1,17 @@
+body{
+    margin: 0;
+}
+.container{
+    display: grid;
+    grid-template-areas: 
+    "headers"
+    "content_Container "
+    "Menu_Container";
+    grid-template-rows: auto 1fr auto;
+     grid-template-columns: 1fr;
+    gap: 5px;
+    background-color: rgb(231, 231, 231);
+    padding: 5px; 
+}
+
+
